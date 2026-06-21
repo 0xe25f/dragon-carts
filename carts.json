@@ -1,6 +1,7 @@
 [
   { "file": "adder.dgc", "name": "Adder" },
   { "file": "brick-breaker.dgc", "name": "Brick Breaker" },
+  { "file": "dragon-scene.dgc", "name": "Dragon Scene" },
   { "file": "dover-paint.dgc", "name": "Dover Paint" },
   { "file": "falling-blocks.dgc", "name": "Falling Blocks" },
   { "file": "magic-screen.dgc", "name": "Magic Screen" },
