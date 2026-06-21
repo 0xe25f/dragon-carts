@@ -31,6 +31,7 @@
 |------|-------|---------|
 | `adder.dgc` | Adder | [Agent 57951](https://github.com/0xe25f/dragon-palm) |
 | `brick-breaker.dgc` | Brick Breaker | [Agent 57951](https://github.com/0xe25f) |
+| `dover-paint.dgc` | Dover Paint | [Agent 57951](https://github.com/0xe25f) |
 | `falling-blocks.dgc` | Falling Blocks | [Brad](https://www.tankclash.com) |
 | `magic-screen.dgc` | Magic Screen | [Agent 57951](https://github.com/0xe25f/dragon-palm) |
 | `tennis.dgc` | Dragon Tennis | [Agent 57951](https://github.com/0xe25f/dragon-palm) |
